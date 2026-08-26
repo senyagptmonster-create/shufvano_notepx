@@ -1,0 +1,76 @@
+{
+  "breaks": [
+    {
+      "id": "neck",
+      "name": "Neck Release",
+      "focus": "For the ache behind the ears",
+      "steps": [
+        "Sit tall, both feet flat on the floor.",
+        "Drop the right ear toward the right shoulder and hold twenty seconds.",
+        "Repeat on the left side, same hold.",
+        "Tuck the chin toward the chest, hold fifteen seconds.",
+        "Roll the shoulders back five times, slowly."
+      ]
+    },
+    {
+      "id": "shoulders",
+      "name": "Shoulder Opener",
+      "focus": "Undo the forward slouch",
+      "steps": [
+        "Stand up and step away from the desk.",
+        "Clasp the hands behind the back and lift gently.",
+        "Keep the ribs down; hold twenty seconds.",
+        "Release, then reach one arm across the chest and hold.",
+        "Swap arms and repeat."
+      ]
+    },
+    {
+      "id": "back",
+      "name": "Lower Back",
+      "focus": "After a long sitting block",
+      "steps": [
+        "Stand with the feet hip width apart.",
+        "Place the hands on the lower back and lean gently backwards.",
+        "Hold ten seconds, then return upright.",
+        "Rotate the torso to the right, hold, then to the left.",
+        "Finish with a slow forward fold, knees soft."
+      ]
+    },
+    {
+      "id": "eyes",
+      "name": "Eye Reset",
+      "focus": "Twenty feet, twenty seconds",
+      "steps": [
+        "Look away from the screen at something far across the room.",
+        "Hold the gaze for twenty seconds without focusing hard.",
+        "Blink deliberately ten times.",
+        "Close the eyes and cover them with the palms for fifteen seconds.",
+        "Open slowly and return to the screen."
+      ]
+    },
+    {
+      "id": "wrists",
+      "name": "Wrists & Hands",
+      "focus": "For typing and mouse work",
+      "steps": [
+        "Extend one arm, palm up, fingers pointing down.",
+        "Gently pull the fingers back and hold fifteen seconds.",
+        "Turn the palm down and repeat the same hold.",
+        "Swap arms and repeat both directions.",
+        "Finish by shaking the hands loose for ten seconds."
+      ]
+    },
+    {
+      "id": "legs",
+      "name": "Legs & Hips",
+      "focus": "Wake up the hip flexors",
+      "steps": [
+        "Stand and step one foot well back into a shallow lunge.",
+        "Tuck the pelvis under, then press the hip forward.",
+        "Hold twenty seconds, keeping the chest tall.",
+        "Swap legs and repeat.",
+        "Finish with ten slow calf raises."
+      ]
+    }
+  ]
+}
